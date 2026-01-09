@@ -1,0 +1,43 @@
+*,
+html {
+    padding: 0;
+    margin: 0;
+    font-family: "VCR", monospace;
+    font-weight: 200;
+    letter-spacing: 3px;
+    color: #D7E5FE;
+}
+
+@font-face {
+  font-family: "VCR";
+  src: url("../assets/fonts/VCR_OSD_MONO_1.001.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+    background-color: #0A1527;
+    -webkit-font-smoothing: none;
+    -moz-osx-font-smoothing: grayscale;
+    image-rendering: pixelated;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      rgba(255,255,255,0.02),
+      rgba(255,255,255,0.02) 0.1px,
+      transparent 1px,
+      transparent 3px
+    );
+  pointer-events: none;
+}
